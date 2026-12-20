@@ -1,4 +1,5 @@
-"""UrbanFast Logistics - Pregunta 1: análisis exploratorio reproducible."""
+"""UrbanFast Logistics - análisis exploratorio y ejecución reproducible."""
+import argparse
 from pathlib import Path
 
 import matplotlib.pyplot as plt
@@ -23,9 +24,9 @@ NUMERIC = [
 ]
 
 
-def cargar_datos():
+def cargar_datos(ruta_dataset=DATASET):
     """Lee la fuente original sin modificarla y verifica el esquema básico."""
-    df = pd.read_excel(DATASET)
+    df = pd.read_excel(ruta_dataset)
     faltantes = set(COLS) - set(df.columns)
     if faltantes:
         raise ValueError(f"Faltan columnas requeridas: {sorted(faltantes)}")
@@ -58,7 +59,7 @@ def cargar_datos():
         df["envios_programados"] / df["vehiculos_en_ruta"].where(df["vehiculos_en_ruta"] > 0)
     )
     df["mes"] = df["fecha_registro"].dt.to_period("M").astype(str)
-    return df.sort_values("fecha_registro").reset_index(drop=True)
+    return df.sort_values("fecha_registro", kind="stable").reset_index(drop=True)
 
 
 def resumen(df):
@@ -78,9 +79,10 @@ def resumen(df):
     }
 
 
-def exportar_areas(df):
+def exportar_areas(df, directorio=OUTPUTS):
     """Entrega archivos separados sin cambiar la información original."""
-    OUTPUTS.mkdir(parents=True, exist_ok=True)
+    directorio = Path(directorio)
+    directorio.mkdir(parents=True, exist_ok=True)
     operaciones = [
         "fecha_registro", "centro_distribucion", "zona_reparto",
         "envios_programados", "envios_entregados", "tiempo_promedio_entrega_hr",
@@ -92,18 +94,19 @@ def exportar_areas(df):
         "cumplimiento_plazo", "envios_entregados", "volumen_consistente",
     ]
     df[operaciones].to_csv(
-        OUTPUTS / "operaciones.csv", index=False, encoding="utf-8-sig", sep=";",
+        directorio / "operaciones.csv", index=False, encoding="utf-8-sig", sep=";",
         decimal=",", date_format="%Y-%m-%d"
     )
     df[gestion].to_csv(
-        OUTPUTS / "gestion_control.csv", index=False, encoding="utf-8-sig", sep=";",
+        directorio / "gestion_control.csv", index=False, encoding="utf-8-sig", sep=";",
         decimal=",", date_format="%Y-%m-%d"
     )
 
 
-def dashboard(df, kpi):
+def dashboard(df, kpi, directorio=DASHBOARDS):
     """Dashboard integrado de seis visualizaciones para el caso."""
-    DASHBOARDS.mkdir(parents=True, exist_ok=True)
+    directorio = Path(directorio)
+    directorio.mkdir(parents=True, exist_ok=True)
     sns.set_theme(style="whitegrid", font_scale=1.05)
     navy, teal, orange, slate = "#152D42", "#087E8B", "#C46A31", "#536579"
     fig, axes = plt.subplots(2, 3, figsize=(19, 10.5))
@@ -192,17 +195,23 @@ def dashboard(df, kpi):
     fig.text(.065, .032, "Costos en unidades monetarias no especificadas por el dataset. Los meses de cobertura parcial "
              "deben interpretarse con cautela. Fuente: dataset oficial del caso.",
              color=slate, fontsize=10)
-    ruta = DASHBOARDS / "dashboard_exploratorio.png"
+    ruta = directorio / "dashboard_exploratorio.png"
     fig.savefig(ruta, dpi=150, facecolor=fig.get_facecolor())
     plt.close(fig)
     return ruta
 
 
 def main():
-    df = cargar_datos()
+    parser = argparse.ArgumentParser(description="Análisis operacional UrbanFast")
+    parser.add_argument("--dataset", type=Path, default=DATASET,
+                        help="Ruta del archivo Excel de entrada")
+    parser.add_argument("--output-dir", type=Path, default=ROOT,
+                        help="Directorio raíz de dashboards y outputs")
+    args = parser.parse_args()
+    df = cargar_datos(args.dataset)
     kpi = resumen(df)
-    exportar_areas(df)
-    ruta = dashboard(df, kpi)
+    exportar_areas(df, args.output_dir / "outputs")
+    ruta = dashboard(df, kpi, args.output_dir / "dashboards")
     print(f"Registros: {len(df)} | Variables originales: {len(COLS)}")
     print(f"Periodo: {df['fecha_registro'].min():%Y-%m-%d} al {df['fecha_registro'].max():%Y-%m-%d}")
     print(f"Duplicados exactos: {df[COLS].duplicated().sum()}")
@@ -229,8 +238,8 @@ def main():
     print(df.groupby("cumplimiento_plazo")[
         ["envios_programados", "vehiculos_en_ruta", "carga_por_vehiculo"]
     ].mean().round(2).to_string())
-    print(f"\nDashboard generado: {ruta.relative_to(ROOT)}")
-    print("Salidas: outputs/operaciones.csv y outputs/gestion_control.csv")
+    print(f"\nDashboard generado: {ruta.resolve()}")
+    print(f"Salidas: {args.output_dir.resolve() / 'outputs'}")
 
 
 if __name__ == "__main__":
