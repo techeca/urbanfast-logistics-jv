@@ -1,0 +1,201 @@
+﻿fecha_registro;centro_distribucion;costo_operativo_diario;cumplimiento_plazo;envios_entregados;volumen_consistente
+2025-02-01;CD Norte;3149589;No cumple;305;True
+2025-02-02;CD Centro;4123472;Cumple;160;True
+2025-02-03;CD Sur;3175237;Cumple;104;True
+2025-02-04;CD Norte;2403495;No cumple;201;True
+2025-02-05;CD Centro;1584976;No cumple;156;True
+2025-02-06;CD Sur;3350608;No cumple;176;True
+2025-02-07;CD Norte;3983019;No cumple;115;True
+2025-02-08;CD Centro;2842994;Cumple;242;True
+2025-02-09;CD Sur;3674078;No cumple;391;False
+2025-02-10;CD Sur;1931746;No cumple;295;False
+2025-02-11;CD Sur;1816674;No cumple;253;True
+2025-02-12;CD Norte;4056226;No cumple;412;True
+2025-02-13;CD Sur;2994833;No cumple;291;True
+2025-02-14;CD Norte;2464552;Cumple;364;True
+2025-02-15;CD Norte;4068898;Cumple;115;True
+2025-02-16;CD Norte;4133880;Cumple;279;False
+2025-02-17;CD Norte;3215453;No cumple;164;True
+2025-02-18;CD Sur;2827921;Cumple;346;True
+2025-02-19;CD Sur;1631758;Cumple;342;False
+2025-02-20;CD Norte;4316934;Cumple;362;True
+2025-02-21;CD Norte;4302356;No cumple;115;True
+2025-02-22;CD Centro;1852378;Cumple;101;True
+2025-02-23;CD Norte;2089273;No cumple;370;True
+2025-02-24;CD Norte;2456615;Cumple;342;True
+2025-02-25;CD Centro;2392311;No cumple;151;True
+2025-02-26;CD Norte;4042099;Cumple;277;True
+2025-02-27;CD Centro;4013097;No cumple;209;True
+2025-02-28;CD Norte;3630213;No cumple;296;False
+2025-03-01;CD Sur;3771019;No cumple;262;False
+2025-03-02;CD Norte;2605621;Cumple;413;False
+2025-03-03;CD Centro;1862677;Cumple;97;True
+2025-03-04;CD Sur;1599976;No cumple;360;True
+2025-03-05;CD Sur;1566843;No cumple;237;False
+2025-03-06;CD Norte;3342498;Cumple;270;True
+2025-03-07;CD Sur;3806776;No cumple;361;True
+2025-03-08;CD Centro;4197283;Cumple;397;True
+2025-03-09;CD Norte;4319638;No cumple;371;False
+2025-03-10;CD Norte;3543926;No cumple;333;True
+2025-03-11;CD Centro;3093753;Cumple;286;False
+2025-03-12;CD Norte;3772158;No cumple;137;False
+2025-03-13;CD Norte;1699432;No cumple;122;True
+2025-03-14;CD Sur;2036086;No cumple;107;True
+2025-03-15;CD Centro;4370775;Cumple;129;False
+2025-03-16;CD Norte;3668134;Cumple;100;True
+2025-03-17;CD Norte;2366237;No cumple;367;False
+2025-03-18;CD Norte;2366080;Cumple;125;True
+2025-03-19;CD Sur;4083723;Cumple;92;True
+2025-03-20;CD Centro;3993613;Cumple;240;True
+2025-03-21;CD Norte;2457407;Cumple;259;True
+2025-03-22;CD Centro;2373642;Cumple;89;True
+2025-03-23;CD Norte;1560666;Cumple;136;True
+2025-03-24;CD Norte;3262896;Cumple;416;False
+2025-03-25;CD Centro;2559458;No cumple;60;True
+2025-03-26;CD Norte;1713573;Cumple;289;False
+2025-03-27;CD Centro;2228119;Cumple;62;True
+2025-03-28;CD Centro;2268918;No cumple;363;False
+2025-03-29;CD Norte;2652383;No cumple;401;False
+2025-03-30;CD Centro;2500404;No cumple;338;False
+2025-03-31;CD Sur;1973812;No cumple;389;False
+2025-04-01;CD Centro;3003536;Cumple;402;False
+2025-04-02;CD Centro;3307698;Cumple;179;True
+2025-04-03;CD Centro;3134113;Cumple;403;False
+2025-04-04;CD Centro;3953838;No cumple;112;True
+2025-04-05;CD Centro;3562330;No cumple;326;True
+2025-04-06;CD Sur;1688539;Cumple;196;True
+2025-04-07;CD Sur;2071992;Cumple;391;True
+2025-04-08;CD Sur;1974693;No cumple;179;True
+2025-04-09;CD Centro;3716553;No cumple;355;False
+2025-04-10;CD Sur;4394624;No cumple;372;False
+2025-04-11;CD Norte;2088868;Cumple;383;False
+2025-04-12;CD Norte;3239924;Cumple;175;True
+2025-04-13;CD Centro;3677183;Cumple;387;False
+2025-04-14;CD Centro;3213584;Cumple;172;True
+2025-04-15;CD Centro;2837582;No cumple;332;True
+2025-04-16;CD Norte;4199869;No cumple;130;True
+2025-04-17;CD Sur;2949905;No cumple;323;False
+2025-04-18;CD Sur;2399570;Cumple;393;False
+2025-04-19;CD Norte;3336980;No cumple;76;True
+2025-04-20;CD Norte;2503127;No cumple;312;False
+2025-04-21;CD Centro;1747579;Cumple;62;True
+2025-04-22;CD Norte;2206199;Cumple;419;False
+2025-04-23;CD Norte;1814250;Cumple;192;False
+2025-04-24;CD Norte;4155096;Cumple;89;True
+2025-04-25;CD Norte;1783985;Cumple;289;False
+2025-04-26;CD Sur;3792584;Cumple;393;False
+2025-04-27;CD Sur;1840053;Cumple;251;True
+2025-04-28;CD Sur;3907688;Cumple;340;False
+2025-04-29;CD Centro;2767210;No cumple;252;True
+2025-04-30;CD Sur;4167321;No cumple;273;False
+2025-05-01;CD Centro;2847102;No cumple;415;False
+2025-05-02;CD Norte;3589015;No cumple;167;True
+2025-05-03;CD Norte;3553442;No cumple;299;True
+2025-05-04;CD Centro;2319190;Cumple;278;False
+2025-05-05;CD Norte;3880928;No cumple;281;True
+2025-05-06;CD Sur;3995793;No cumple;267;False
+2025-05-07;CD Sur;3446277;No cumple;192;True
+2025-05-08;CD Centro;2981574;Cumple;209;False
+2025-05-09;CD Sur;4442564;Cumple;298;False
+2025-05-10;CD Centro;3065397;No cumple;215;True
+2025-05-11;CD Norte;1830913;Cumple;145;True
+2025-05-12;CD Centro;2192823;Cumple;341;True
+2025-05-13;CD Sur;2368610;Cumple;425;False
+2025-05-14;CD Centro;3376250;No cumple;65;True
+2025-05-15;CD Norte;3230557;Cumple;233;False
+2025-05-16;CD Norte;2786405;No cumple;333;True
+2025-05-17;CD Centro;1815318;No cumple;390;False
+2025-05-18;CD Centro;1715179;No cumple;355;True
+2025-05-19;CD Centro;2372509;No cumple;211;True
+2025-05-20;CD Sur;3976582;Cumple;254;True
+2025-05-21;CD Norte;2228161;Cumple;392;False
+2025-05-22;CD Norte;4361742;No cumple;112;True
+2025-05-23;CD Sur;1505507;Cumple;340;False
+2025-05-24;CD Sur;2344472;Cumple;62;True
+2025-05-25;CD Sur;3384733;Cumple;259;False
+2025-05-26;CD Norte;3020279;Cumple;161;True
+2025-05-27;CD Sur;2014767;No cumple;131;True
+2025-05-28;CD Norte;3174416;Cumple;311;True
+2025-05-29;CD Sur;2818564;No cumple;248;False
+2025-05-30;CD Sur;3674599;Cumple;293;False
+2025-05-31;CD Sur;2933062;No cumple;351;False
+2025-06-01;CD Norte;1961421;Cumple;412;False
+2025-06-02;CD Centro;3837259;No cumple;174;True
+2025-06-03;CD Centro;2724582;No cumple;341;False
+2025-06-04;CD Sur;2469468;Cumple;229;True
+2025-06-05;CD Sur;4164331;Cumple;272;False
+2025-06-06;CD Centro;3298270;Cumple;367;False
+2025-06-07;CD Centro;3544485;No cumple;321;True
+2025-06-08;CD Centro;3141072;No cumple;315;False
+2025-06-09;CD Sur;3453496;No cumple;139;False
+2025-06-10;CD Norte;3996330;Cumple;356;False
+2025-06-11;CD Centro;3979389;Cumple;320;True
+2025-06-12;CD Norte;4053139;No cumple;68;True
+2025-06-13;CD Norte;2705490;Cumple;125;False
+2025-06-14;CD Sur;4286673;Cumple;80;True
+2025-06-15;CD Centro;1873684;No cumple;318;True
+2025-06-16;CD Centro;2151384;Cumple;234;True
+2025-06-17;CD Centro;2509098;Cumple;137;True
+2025-06-18;CD Norte;2913904;No cumple;324;False
+2025-06-19;CD Norte;3664432;Cumple;199;True
+2025-06-20;CD Centro;2755394;No cumple;124;True
+2025-06-21;CD Sur;3778988;No cumple;70;True
+2025-06-22;CD Norte;3722531;No cumple;421;False
+2025-06-23;CD Centro;1600607;Cumple;180;False
+2025-06-24;CD Centro;2510140;Cumple;429;False
+2025-06-25;CD Centro;3437061;No cumple;343;True
+2025-06-26;CD Sur;3733817;Cumple;91;True
+2025-06-27;CD Norte;1984835;No cumple;91;True
+2025-06-28;CD Norte;2620136;Cumple;349;True
+2025-06-29;CD Centro;2812961;No cumple;325;True
+2025-06-30;CD Norte;3731710;Cumple;281;True
+2025-07-01;CD Norte;3025468;Cumple;394;False
+2025-07-02;CD Centro;3820636;No cumple;126;True
+2025-07-03;CD Norte;2760804;Cumple;389;False
+2025-07-04;CD Centro;2240195;Cumple;263;False
+2025-07-05;CD Sur;2898712;No cumple;181;False
+2025-07-06;CD Centro;2844688;No cumple;381;True
+2025-07-07;CD Sur;2330820;No cumple;251;False
+2025-07-08;CD Sur;3218247;Cumple;141;True
+2025-07-09;CD Norte;3580986;No cumple;193;True
+2025-07-10;CD Norte;3155945;No cumple;171;True
+2025-07-11;CD Centro;4259706;No cumple;226;True
+2025-07-12;CD Centro;2956882;No cumple;411;False
+2025-07-13;CD Norte;3723466;Cumple;110;True
+2025-07-14;CD Centro;4211476;Cumple;202;True
+2025-07-15;CD Centro;3769587;Cumple;180;True
+2025-07-16;CD Centro;3257157;No cumple;269;False
+2025-07-17;CD Norte;3771580;No cumple;428;False
+2025-07-18;CD Norte;1562377;Cumple;321;False
+2025-07-19;CD Sur;3606319;Cumple;429;False
+2025-07-20;CD Centro;3808956;Cumple;184;True
+2025-07-21;CD Centro;1857998;No cumple;400;False
+2025-07-22;CD Sur;2838904;No cumple;184;True
+2025-07-23;CD Norte;3740797;Cumple;82;True
+2025-07-24;CD Sur;2789977;Cumple;298;True
+2025-07-25;CD Norte;3439898;No cumple;285;True
+2025-07-26;CD Sur;1797491;No cumple;419;False
+2025-07-27;CD Sur;1512137;No cumple;111;True
+2025-07-28;CD Centro;3263118;No cumple;412;False
+2025-07-29;CD Centro;3052881;Cumple;237;True
+2025-07-30;CD Centro;1664803;Cumple;370;False
+2025-07-31;CD Centro;3321784;No cumple;76;True
+2025-08-01;CD Centro;4424003;No cumple;175;True
+2025-08-02;CD Sur;1964640;No cumple;359;False
+2025-08-03;CD Norte;2743832;Cumple;207;False
+2025-08-04;CD Norte;3143800;Cumple;334;False
+2025-08-05;CD Centro;2580674;Cumple;270;False
+2025-08-06;CD Centro;4102110;Cumple;60;True
+2025-08-07;CD Sur;1952311;No cumple;72;True
+2025-08-08;CD Centro;4173940;No cumple;105;True
+2025-08-09;CD Centro;2667683;No cumple;337;False
+2025-08-10;CD Sur;4395887;Cumple;332;False
+2025-08-11;CD Norte;2190411;No cumple;234;False
+2025-08-12;CD Centro;3251489;No cumple;331;False
+2025-08-13;CD Sur;2029213;No cumple;422;False
+2025-08-14;CD Sur;3518945;No cumple;310;True
+2025-08-15;CD Sur;2070581;No cumple;262;False
+2025-08-16;CD Norte;3775982;Cumple;149;False
+2025-08-17;CD Sur;2481084;Cumple;380;True
+2025-08-18;CD Norte;4100467;Cumple;148;True
+2025-08-19;CD Norte;3269091;Cumple;92;True
