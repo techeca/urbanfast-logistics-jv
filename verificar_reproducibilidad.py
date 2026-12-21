@@ -16,6 +16,9 @@ ARCHIVOS = (
     "outputs/operaciones.csv",
     "outputs/gestion_control.csv",
     "dashboards/dashboard_exploratorio.png",
+    "outputs/estadisticas_centros.csv",
+    "outputs/correlaciones.csv",
+    "outputs/resultados_analiticos.joblib",
 )
 
 
@@ -25,6 +28,16 @@ def huella(ruta):
     with Path(ruta).open("rb") as archivo:
         for bloque in iter(lambda: archivo.read(1024 * 1024), b""):
             digest.update(bloque)
+    return digest.hexdigest()
+
+
+def huella_codigo():
+    """Incluye el orquestador y todos los módulos Python."""
+    digest = hashlib.sha256()
+    for ruta in [ROOT / "main.py", *sorted((ROOT / "src").glob("*.py"))]:
+        digest.update(ruta.relative_to(ROOT).as_posix().encode("utf-8"))
+        digest.update(b"\0")
+        digest.update(bytes.fromhex(huella(ruta)))
     return digest.hexdigest()
 
 
@@ -41,12 +54,12 @@ def ejecutar(dataset, destino):
 def verificar(dataset):
     dataset = dataset.resolve()
     fuente_antes = huella(dataset)
-    codigo_antes = huella(ROOT / "main.py")
+    codigo_antes = huella_codigo()
     print(f"Python: {sys.version.split()[0]}", flush=True)
-    for paquete in ("pandas", "numpy", "matplotlib", "seaborn", "openpyxl"):
+    for paquete in ("pandas", "numpy", "matplotlib", "seaborn", "openpyxl", "scipy", "joblib"):
         print(f"{paquete}: {version(paquete)}", flush=True)
     print(f"SHA-256 del dataset: {fuente_antes}", flush=True)
-    print(f"SHA-256 del script main.py: {codigo_antes}", flush=True)
+    print(f"SHA-256 del conjunto main.py y src/: {codigo_antes}", flush=True)
 
     with TemporaryDirectory(prefix="urbanfast_") as temporal:
         carpeta = Path(temporal)
@@ -82,7 +95,7 @@ def verificar(dataset):
         gc = pd.read_csv(destino_prueba / ARCHIVOS[1], sep=";", decimal=",")
         actualizacion_ok = len(op) == len(gc) == len(original) + 1
         fuente_intacta = huella(dataset) == fuente_antes
-        codigo_intacto = huella(ROOT / "main.py") == codigo_antes
+        codigo_intacto = huella_codigo() == codigo_antes
         grafico_generado = (destino_prueba / ARCHIVOS[2]).is_file()
 
         print("\n=== RESUMEN FINAL ===")
@@ -92,7 +105,7 @@ def verificar(dataset):
         print(f"Registros prueba sintética (Gestión y Control): {len(gc)}")
         print(f"Dashboard actualizado: {'SÍ' if grafico_generado else 'NO'}")
         print(f"Dataset original intacto: {'SÍ' if fuente_intacta else 'NO'}")
-        print(f"Script original intacto: {'SÍ' if codigo_intacto else 'NO'}")
+        print(f"Código original intacto: {'SÍ' if codigo_intacto else 'NO'}")
         correcto = all(comparaciones) and actualizacion_ok and fuente_intacta and codigo_intacto and grafico_generado
         print(f"RESULTADO: {'PRUEBA SUPERADA' if correcto else 'REVISAR DIFERENCIAS'}")
         if not correcto:

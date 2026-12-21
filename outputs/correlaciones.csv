@@ -1,0 +1,4 @@
+﻿variable_x;variable_y;n_pares;rho_spearman;p_valor
+carga_por_vehiculo;tiempo_promedio_entrega_hr;200;-0,026558353187411746;0,7089225954924212
+carga_por_vehiculo;cumple;200;-0,13562142608716213;0,055516623295303276
+incidencias;tiempo_promedio_entrega_hr;200;0,024914928704668122;0,7261915136172712

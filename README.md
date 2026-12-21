@@ -34,8 +34,11 @@ El archivo original se conserva sin cambios. El [diccionario de datos](docs/dicc
 | Ubicación | Descripción |
 |---|---|
 | [data/raw/](data/raw/) | Datos originales, sin modificaciones. |
-| [main.py](main.py) | Ejecución automatizada del análisis, indicadores, visualización y exportación. |
-| [notebooks/](notebooks/) | Notebook documentado que reutiliza las funciones del script principal. |
+| [main.py](main.py) | Orquestador de los módulos analíticos. |
+| [src/](src/) | Funciones reutilizables de carga, indicadores, estadísticas, visualización y salidas. |
+| [consultar_resultados.py](consultar_resultados.py) | Recuperación de resultados persistidos con Joblib. |
+| [tests/](tests/) | Pruebas de funciones y persistencia. |
+| [notebooks/](notebooks/) | Notebook documentado que reutiliza directamente los módulos de src/. |
 | [dashboards/](dashboards/) | Dashboard generado a partir de los datos. |
 | [outputs/](outputs/) | Resultados diferenciados de Operaciones y Gestión y Control. |
 | [docs/](docs/) | Diccionario de datos y guía del flujo reproducible. |
@@ -55,7 +58,23 @@ El archivo `requirements-lock.txt`, cuando se genere en el equipo de trabajo, re
 - Visual Studio Code con extensiones Python y Jupyter (para ejecutar el notebook).
 - Acceso a los archivos del repositorio.
 
-Desde PowerShell, en la carpeta raíz del proyecto, crear un entorno virtual si todavía no existe e instalar las dependencias:
+Desde macOS (Terminal, zsh), crear el entorno si todavía no existe (verificar antes que Python 3.12 esté disponible), activarlo e instalar las dependencias:
+
+```bash
+python3 --version
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements-notebook.txt
+python -m pip freeze > requirements-lock.txt
+python main.py
+python verificar_reproducibilidad.py
+python -m unittest discover -s tests -v
+python consultar_resultados.py
+```
+
+Si el entorno ya existe se debe activar, no volver a crearlo. El archivo de versiones resueltas es específico del entorno instalado.
+
+En Windows (PowerShell), los comandos equivalentes para preparar el entorno son:
 
 ```powershell
 py -3.12 -m venv .venv
@@ -70,6 +89,8 @@ py -3.12 -m venv .venv
 | Seaborn | 0.13.2 | Visualización estadística. |
 | OpenPyXL | 3.1.5 | Lectura de Excel. |
 | IPykernel | 6.29.5 | Ejecución del notebook en Jupyter. |
+| SciPy | 1.17.0 | Correlaciones de Spearman. |
+| Joblib | 1.5.3 | Ejecución por grupos, persistencia y reutilización de resultados. |
 
 Registrar las versiones instaladas y conservarlas en Git:
 
@@ -94,7 +115,7 @@ También puede abrirse el [notebook de análisis](notebooks/analisis_exploratori
 .\.venv\Scripts\python.exe verificar_reproducibilidad.py
 ```
 
-El script compara dos ejecuciones independientes mediante SHA-256, verifica que la fuente no se modifique y prueba una actualización sintética temporal. Véase la [guía del flujo reproducible](docs/flujo_reproducible.md).
+El script compara seis artefactos de dos ejecuciones independientes mediante SHA-256, comprueba que el código modular y la fuente no se modifiquen y prueba una actualización sintética temporal. Véase la [guía del flujo reproducible](docs/flujo_reproducible.md).
 
 ## 5. Etapas metodológicas
 
@@ -169,6 +190,18 @@ Los registros con estado «No cumple» presentan mayor carga media por vehículo
 
 Los dos CSV contienen los 200 registros, utilizan delimitador punto y coma, decimal coma y codificación UTF-8 con BOM. En ambos se incorpora `volumen_consistente` para transparentar los registros que requieren revisión.
 
+### Estadística adicional mediante funciones reutilizables
+
+| Centro | n | Media (h) | Desviación estándar muestral (h) | P25 (h) | Mediana (h) | P75 (h) |
+|---|---:|---:|---:|---:|---:|---:|
+| CD Centro | 70 | 6,604 | 2,948 | 4,055 | 6,665 | 9,105 |
+| CD Norte | 72 | 6,181 | 2,944 | 3,568 | 5,840 | 8,850 |
+| CD Sur | 58 | 6,481 | 3,321 | 3,463 | 5,860 | 9,738 |
+
+CD Sur presenta la mayor dispersión de tiempos por registro. Las correlaciones de Spearman (SciPy) de la carga por vehículo con el tiempo de entrega y el cumplimiento son -0,0266 y -0,1356, respectivamente; la correlación entre incidencias y el tiempo es 0,0249. Las asociaciones son débiles en el conjunto observado. Los valores p son exploratorios y no permiten inferir causalidad ni descartar relaciones condicionadas por otras variables.
+
+Las funciones se comparten entre el script y el notebook. Joblib permite procesar los grupos de forma independiente y guardar los resultados en [resultados_analiticos.joblib](outputs/resultados_analiticos.joblib), recuperables con `consultar_resultados.py` sin recalcular ni leer el Excel. Los datos estadísticos también se exportan a [estadisticas_centros.csv](outputs/estadisticas_centros.csv) y [correlaciones.csv](outputs/correlaciones.csv). Consultar [arquitectura modular](docs/arquitectura_modular.md). Solo se deben cargar artefactos Joblib generados por el proyecto o de origen verificado.
+
 ## 7. Calidad, límites y uso responsable
 
 La validación inicial no encontró valores nulos en las variables originales ni filas exactamente duplicadas. Se identificaron 85 registros donde los envíos entregados superan los programados. Bajo el supuesto de que ambos campos miden el mismo universo, se trata de una inconsistencia que requiere revisión con el área responsable. Los registros se mantienen, se marcan mediante `volumen_consistente` y se excluyen únicamente del cálculo de la tasa de entrega. No se imputaron ni modificaron valores originales.
@@ -177,7 +210,7 @@ El dataset no especifica la moneda, no identifica envíos individuales ni permit
 
 ## 8. Reproducibilidad y actualización
 
-En la prueba realizada con Python 3.12.16 y las dependencias directas indicadas, los dos CSV y el PNG presentaron huellas SHA-256 iguales entre dos ejecuciones. El archivo original conservó su huella. Una prueba funcional con una fila sintética generó 201 registros en ambos CSV y un nuevo dashboard, sin modificar la fuente oficial. La fila de prueba no representa un evento real y no forma parte de los resultados oficiales.
+En la etapa inicial, los dos CSV y el PNG presentaron huellas SHA-256 iguales entre dos ejecuciones con Python 3.12.16. La comprobación modular amplía la comparación a los dos CSV estadísticos y al artefacto Joblib. El archivo original conservó su huella. Una prueba funcional con una fila sintética generó 201 registros en ambos CSV y un nuevo dashboard, sin modificar la fuente oficial. La fila de prueba no representa un evento real y no forma parte de los resultados oficiales.
 
 Para incorporar una nueva fuente real, conservar la versión original, verificar el esquema y ejecutar, únicamente cuando exista el nuevo archivo:
 

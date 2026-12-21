@@ -3,12 +3,30 @@
 ## Capas del proyecto
 
 - `data/raw/`: archivos fuente sin cambios. Se conserva la versión oficial.
-- `main.py`: carga, validación básica, indicadores, visualización y exportación.
-- `notebooks/analisis_exploratorio.ipynb`: ejecución documentada paso a paso. Importa las funciones de `main.py` y evita duplicar cálculos.
+- `main.py`: orquestador del pipeline.
+- `src/`: módulos externos para carga, análisis, visualización y persistencia.
+- `tests/`: pruebas de componentes.
+- `notebooks/analisis_exploratorio.ipynb`: ejecución documentada paso a paso. Importa las funciones de `src/` y evita duplicar cálculos.
 - `requirements.txt` y `requirements-notebook.txt`: dependencias y versiones directas.
 - `outputs/` y `dashboards/`: entregables regenerables de la versión oficial.
 - `runs/`: salidas locales de otras versiones de datos, excluidas del control de versiones por defecto.
 - `verificar_reproducibilidad.py`: prueba independiente de reproducibilidad y actualización.
+
+## Preparar el entorno en macOS
+
+Si ya existe un entorno virtual, activarlo y actualizar las dependencias:
+
+```bash
+source .venv/bin/activate
+python -m pip install -r requirements-notebook.txt
+python -m pip freeze > requirements-lock.txt
+python main.py
+python consultar_resultados.py
+python -m unittest discover -s tests -v
+python verificar_reproducibilidad.py
+```
+
+Si no existe, crear primero el entorno con Python 3.12. Registrar en Git las versiones resueltas. El notebook debe seleccionar el intérprete del entorno virtual.
 
 ## Preparar el entorno en Windows
 
@@ -29,7 +47,7 @@ Registrar en Git el archivo de versiones resueltas (`requirements-lock.txt`). Pa
 .\.venv\Scripts\python.exe verificar_reproducibilidad.py
 ```
 
-La prueba ejecuta el pipeline dos veces en carpetas temporales independientes, compara las huellas SHA-256 de los dos CSV y el dashboard, y comprueba que el contenido de la fuente no se haya alterado. Después realiza una prueba sintética con una fila adicional; no representa una nueva operación real y no altera ni se incorpora a los resultados oficiales. Las carpetas temporales desaparecen al terminar la prueba. La igualdad binaria del PNG se exige dentro del mismo entorno; entre sistemas operativos, fuentes y configuraciones gráficas pueden cambiar su hash aunque los datos sean iguales.
+La prueba ejecuta el pipeline dos veces en carpetas temporales independientes, compara las huellas SHA-256 de los dos CSV por área, el dashboard, los dos CSV estadísticos y el artefacto Joblib, y comprueba que la fuente y los archivos Python de la canalización no se hayan alterado. Después realiza una prueba sintética con una fila adicional; no representa una nueva operación real y no altera ni se incorpora a los resultados oficiales. Las carpetas temporales desaparecen al terminar la prueba. La igualdad binaria del PNG se exige dentro del mismo entorno; entre sistemas operativos, fuentes y configuraciones gráficas pueden cambiar su hash aunque los datos sean iguales.
 
 ## Actualizar con datos reales
 
@@ -46,4 +64,4 @@ La prueba ejecuta el pipeline dos veces en carpetas temporales independientes, c
 
 ## Gestión de versiones
 
-Utilizar commits descriptivos para cambios verificables, ramas de trabajo para nuevas funciones y revisión antes de integrar cambios. Documentar cambios de esquema, dependencias y resultados, y conservar las fuentes originales. La implementación formal de documentación y scripts modulares continúa en las preguntas siguientes.
+Utilizar commits descriptivos para cambios verificables, ramas de trabajo para nuevas funciones y revisión antes de integrar cambios. Documentar cambios de esquema, dependencias y resultados, y conservar las fuentes originales. La arquitectura modular se documenta en [arquitectura_modular.md](arquitectura_modular.md).
