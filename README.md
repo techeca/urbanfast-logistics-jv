@@ -43,11 +43,10 @@ El archivo original se conserva sin cambios. El [diccionario de datos](docs/dicc
 | [outputs/](outputs/) | Resultados diferenciados de Operaciones y Gestión y Control. |
 | [docs/](docs/) | Diccionario de datos y guía del flujo reproducible. |
 | [requirements.txt](requirements.txt) | Versiones de las dependencias directas. |
-| [requirements-notebook.txt](requirements-notebook.txt) | Dependencias para el notebook. |
 | [verificar_reproducibilidad.py](verificar_reproducibilidad.py) | Prueba de consistencia de salidas y actualización controlada. |
 | README.md | Guía de entrada: propósito, ejecución, resultados y limitaciones. |
 
-El archivo `requirements-lock.txt`, cuando se genere en el equipo de trabajo, registra las versiones resueltas de las dependencias directas y transitivas. El directorio `.venv/` se excluye del control de versiones.
+El directorio `.venv/` se excluye del control de versiones.
 
 ## 4. Instalación y ejecución
 
@@ -64,8 +63,7 @@ Desde macOS (Terminal, zsh), crear el entorno si todavía no existe (verificar a
 python3 --version
 python3 -m venv .venv
 source .venv/bin/activate
-python -m pip install -r requirements-notebook.txt
-python -m pip freeze > requirements-lock.txt
+python -m pip install -r requirements.txt
 python main.py
 python verificar_reproducibilidad.py
 python -m unittest discover -s tests -v
@@ -78,7 +76,7 @@ En Windows (PowerShell), los comandos equivalentes para preparar el entorno son:
 
 ```powershell
 py -3.12 -m venv .venv
-.\.venv\Scripts\python.exe -m pip install -r requirements-notebook.txt
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
 ```
 
 | Librería | Versión directa | Uso |
@@ -91,13 +89,6 @@ py -3.12 -m venv .venv
 | IPykernel | 6.29.5 | Ejecución del notebook en Jupyter. |
 | SciPy | 1.17.0 | Correlaciones de Spearman. |
 | Joblib | 1.5.3 | Ejecución por grupos, persistencia y reutilización de resultados. |
-
-Registrar las versiones instaladas y conservarlas en Git:
-
-```powershell
-.\.venv\Scripts\python.exe -m pip freeze |
-    Set-Content -Encoding ascii requirements-lock.txt
-```
 
 Para reproducir el entorno en otro equipo Windows compatible, utilizar el archivo de versiones resueltas una vez que esté disponible.
 
@@ -115,7 +106,7 @@ También puede abrirse el [notebook de análisis](notebooks/analisis_exploratori
 .\.venv\Scripts\python.exe verificar_reproducibilidad.py
 ```
 
-El script compara seis artefactos de dos ejecuciones independientes mediante SHA-256, comprueba que el código modular y la fuente no se modifiquen y prueba una actualización sintética temporal. Véase la [guía del flujo reproducible](docs/flujo_reproducible.md).
+El script compara once artefactos de dos ejecuciones independientes mediante SHA-256, comprueba que el código modular y la fuente original no se modifiquen y realiza una prueba controlada de actualización mediante un registro sintético temporal.
 
 ## 5. Etapas metodológicas
 
