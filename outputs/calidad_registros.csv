@@ -1,0 +1,201 @@
+﻿fila_excel;fecha_registro;centro_distribucion;zona_reparto;envios_programados;envios_entregados;tiempo_promedio_entrega_hr;incidencias;costo_operativo_diario;vehiculos_en_ruta;cumplimiento_plazo;diferencia_entregados_programados;tasa_bruta_fila_pct;datos_faltantes;fecha_invalida;numero_invalido;categoria_invalida;valor_negativo;conteo_no_entero;duplicado_exacto;clave_operacional_repetida;programados_cero;vehiculos_cero;entregados_superan_programados;atipico_iqr;con_alerta
+2;2025-02-01;CD Norte;Suburbana;422;305;8,88;22;3149589;14;No cumple;-117;72,27488151658768;False;False;False;False;False;False;False;False;False;False;False;False;False
+3;2025-02-02;CD Centro;Urbana;277;160;8,36;20;4123472;31;Cumple;-117;57,761732851985556;False;False;False;False;False;False;False;False;False;False;False;False;False
+4;2025-02-03;CD Sur;Suburbana;139;104;10,87;1;3175237;28;Cumple;-35;74,82014388489209;False;False;False;False;False;False;False;False;False;False;False;False;False
+5;2025-02-04;CD Norte;Urbana;415;201;2,28;10;2403495;6;No cumple;-214;48,433734939759034;False;False;False;False;False;False;False;False;False;False;False;False;False
+6;2025-02-05;CD Centro;Rural;211;156;3,38;24;1584976;28;No cumple;-55;73,93364928909952;False;False;False;False;False;False;False;False;False;False;False;False;False
+7;2025-02-06;CD Sur;Rural;245;176;11,05;19;3350608;32;No cumple;-69;71,83673469387755;False;False;False;False;False;False;False;False;False;False;False;False;False
+8;2025-02-07;CD Norte;Rural;166;115;11,02;21;3983019;23;No cumple;-51;69,27710843373494;False;False;False;False;False;False;False;False;False;False;False;False;False
+9;2025-02-08;CD Centro;Urbana;254;242;2,32;20;2842994;32;Cumple;-12;95,2755905511811;False;False;False;False;False;False;False;False;False;False;False;False;False
+10;2025-02-09;CD Sur;Suburbana;94;391;9,63;14;3674078;15;No cumple;297;415,9574468085106;False;False;False;False;False;False;False;False;False;False;True;False;True
+11;2025-02-10;CD Sur;Urbana;227;295;1,66;23;1931746;36;No cumple;68;129,95594713656388;False;False;False;False;False;False;False;False;False;False;True;False;True
+12;2025-02-11;CD Sur;Rural;258;253;2,92;3;1816674;25;No cumple;-5;98,06201550387597;False;False;False;False;False;False;False;False;False;False;False;False;False
+13;2025-02-12;CD Norte;Urbana;444;412;2,65;9;4056226;8;No cumple;-32;92,7927927927928;False;False;False;False;False;False;False;False;False;False;False;False;False
+14;2025-02-13;CD Sur;Urbana;373;291;4,59;22;2994833;31;No cumple;-82;78,01608579088472;False;False;False;False;False;False;False;False;False;False;False;False;False
+15;2025-02-14;CD Norte;Urbana;393;364;5,58;6;2464552;37;Cumple;-29;92,6208651399491;False;False;False;False;False;False;False;False;False;False;False;False;False
+16;2025-02-15;CD Norte;Urbana;423;115;11,06;21;4068898;18;Cumple;-308;27,18676122931442;False;False;False;False;False;False;False;False;False;False;False;False;False
+17;2025-02-16;CD Norte;Suburbana;149;279;6,08;9;4133880;12;Cumple;130;187,248322147651;False;False;False;False;False;False;False;False;False;False;True;False;True
+18;2025-02-17;CD Norte;Rural;296;164;2,8;2;3215453;31;No cumple;-132;55,4054054054054;False;False;False;False;False;False;False;False;False;False;False;False;False
+19;2025-02-18;CD Sur;Urbana;347;346;4,36;7;2827921;29;Cumple;-1;99,71181556195965;False;False;False;False;False;False;False;False;False;False;False;False;False
+20;2025-02-19;CD Sur;Rural;106;342;1,57;23;1631758;32;Cumple;236;322,64150943396226;False;False;False;False;False;False;False;False;False;False;True;False;True
+21;2025-02-20;CD Norte;Urbana;370;362;1,79;22;4316934;22;Cumple;-8;97,83783783783784;False;False;False;False;False;False;False;False;False;False;False;False;False
+22;2025-02-21;CD Norte;Suburbana;160;115;6,03;11;4302356;34;No cumple;-45;71,875;False;False;False;False;False;False;False;False;False;False;False;False;False
+23;2025-02-22;CD Centro;Suburbana;377;101;6,88;3;1852378;34;Cumple;-276;26,79045092838196;False;False;False;False;False;False;False;False;False;False;False;False;False
+24;2025-02-23;CD Norte;Urbana;419;370;4,12;14;2089273;26;No cumple;-49;88,3054892601432;False;False;False;False;False;False;False;False;False;False;False;False;False
+25;2025-02-24;CD Norte;Suburbana;370;342;5,49;18;2456615;16;Cumple;-28;92,43243243243244;False;False;False;False;False;False;False;False;False;False;False;False;False
+26;2025-02-25;CD Centro;Rural;410;151;2,59;0;2392311;39;No cumple;-259;36,829268292682926;False;False;False;False;False;False;False;False;False;False;False;False;False
+27;2025-02-26;CD Norte;Urbana;404;277;8,42;15;4042099;11;Cumple;-127;68,56435643564356;False;False;False;False;False;False;False;False;False;False;False;False;False
+28;2025-02-27;CD Centro;Urbana;275;209;5,62;12;4013097;10;No cumple;-66;76,0;False;False;False;False;False;False;False;False;False;False;False;False;False
+29;2025-02-28;CD Norte;Urbana;84;296;3,2;10;3630213;14;No cumple;212;352,3809523809524;False;False;False;False;False;False;False;False;False;False;True;False;True
+30;2025-03-01;CD Sur;Suburbana;184;262;6,72;4;3771019;15;No cumple;78;142,3913043478261;False;False;False;False;False;False;False;False;False;False;True;False;True
+31;2025-03-02;CD Norte;Urbana;215;413;3,69;15;2605621;18;Cumple;198;192,09302325581396;False;False;False;False;False;False;False;False;False;False;True;False;True
+32;2025-03-03;CD Centro;Suburbana;314;97;4,57;15;1862677;6;Cumple;-217;30,89171974522293;False;False;False;False;False;False;False;False;False;False;False;False;False
+33;2025-03-04;CD Sur;Suburbana;394;360;2,8;11;1599976;10;No cumple;-34;91,37055837563452;False;False;False;False;False;False;False;False;False;False;False;False;False
+34;2025-03-05;CD Sur;Suburbana;192;237;9,7;9;1566843;9;No cumple;45;123,4375;False;False;False;False;False;False;False;False;False;False;True;False;True
+35;2025-03-06;CD Norte;Rural;338;270;4,43;3;3342498;16;Cumple;-68;79,88165680473372;False;False;False;False;False;False;False;False;False;False;False;False;False
+36;2025-03-07;CD Sur;Rural;375;361;11,53;16;3806776;23;No cumple;-14;96,26666666666667;False;False;False;False;False;False;False;False;False;False;False;False;False
+37;2025-03-08;CD Centro;Urbana;410;397;5,76;17;4197283;14;Cumple;-13;96,82926829268293;False;False;False;False;False;False;False;False;False;False;False;False;False
+38;2025-03-09;CD Norte;Urbana;152;371;3,13;0;4319638;9;No cumple;219;244,07894736842104;False;False;False;False;False;False;False;False;False;False;True;False;True
+39;2025-03-10;CD Norte;Urbana;429;333;8,9;12;3543926;32;No cumple;-96;77,62237762237763;False;False;False;False;False;False;False;False;False;False;False;False;False
+40;2025-03-11;CD Centro;Rural;84;286;9,2;14;3093753;30;Cumple;202;340,4761904761905;False;False;False;False;False;False;False;False;False;False;True;False;True
+41;2025-03-12;CD Norte;Rural;80;137;10,75;11;3772158;7;No cumple;57;171,25;False;False;False;False;False;False;False;False;False;False;True;False;True
+42;2025-03-13;CD Norte;Urbana;260;122;2,88;3;1699432;21;No cumple;-138;46,92307692307692;False;False;False;False;False;False;False;False;False;False;False;False;False
+43;2025-03-14;CD Sur;Rural;193;107;9,79;18;2036086;6;No cumple;-86;55,44041450777202;False;False;False;False;False;False;False;False;False;False;False;False;False
+44;2025-03-15;CD Centro;Rural;100;129;10,53;16;4370775;39;Cumple;29;129,0;False;False;False;False;False;False;False;False;False;False;True;False;True
+45;2025-03-16;CD Norte;Rural;204;100;4,7;13;3668134;35;Cumple;-104;49,01960784313726;False;False;False;False;False;False;False;False;False;False;False;False;False
+46;2025-03-17;CD Norte;Suburbana;111;367;6,27;21;2366237;10;No cumple;256;330,6306306306306;False;False;False;False;False;False;False;False;False;False;True;False;True
+47;2025-03-18;CD Norte;Suburbana;448;125;8,01;24;2366080;31;Cumple;-323;27,901785714285715;False;False;False;False;False;False;False;False;False;False;False;False;False
+48;2025-03-19;CD Sur;Suburbana;129;92;4,08;19;4083723;16;Cumple;-37;71,31782945736434;False;False;False;False;False;False;False;False;False;False;False;False;False
+49;2025-03-20;CD Centro;Urbana;448;240;10,65;2;3993613;8;Cumple;-208;53,57142857142857;False;False;False;False;False;False;False;False;False;False;False;False;False
+50;2025-03-21;CD Norte;Suburbana;314;259;8,84;20;2457407;38;Cumple;-55;82,48407643312102;False;False;False;False;False;False;False;False;False;False;False;False;False
+51;2025-03-22;CD Centro;Rural;230;89;10,5;10;2373642;29;Cumple;-141;38,69565217391305;False;False;False;False;False;False;False;False;False;False;False;False;False
+52;2025-03-23;CD Norte;Urbana;238;136;6,22;21;1560666;19;Cumple;-102;57,142857142857146;False;False;False;False;False;False;False;False;False;False;False;False;False
+53;2025-03-24;CD Norte;Suburbana;194;416;6,95;17;3262896;22;Cumple;222;214,43298969072166;False;False;False;False;False;False;False;False;False;False;True;False;True
+54;2025-03-25;CD Centro;Urbana;400;60;3,54;7;2559458;37;No cumple;-340;15,0;False;False;False;False;False;False;False;False;False;False;False;False;False
+55;2025-03-26;CD Norte;Rural;242;289;4,8;22;1713573;6;Cumple;47;119,42148760330579;False;False;False;False;False;False;False;False;False;False;True;False;True
+56;2025-03-27;CD Centro;Suburbana;164;62;9,16;6;2228119;29;Cumple;-102;37,80487804878049;False;False;False;False;False;False;False;False;False;False;False;False;False
+57;2025-03-28;CD Centro;Suburbana;159;363;11,57;15;2268918;30;No cumple;204;228,30188679245282;False;False;False;False;False;False;False;False;False;False;True;False;True
+58;2025-03-29;CD Norte;Suburbana;80;401;3,1;3;2652383;25;No cumple;321;501,25;False;False;False;False;False;False;False;False;False;False;True;False;True
+59;2025-03-30;CD Centro;Rural;306;338;2,03;13;2500404;26;No cumple;32;110,45751633986929;False;False;False;False;False;False;False;False;False;False;True;False;True
+60;2025-03-31;CD Sur;Rural;243;389;2,21;9;1973812;26;No cumple;146;160,08230452674897;False;False;False;False;False;False;False;False;False;False;True;False;True
+61;2025-04-01;CD Centro;Urbana;199;402;6,07;14;3003536;19;Cumple;203;202,01005025125627;False;False;False;False;False;False;False;False;False;False;True;False;True
+62;2025-04-02;CD Centro;Urbana;198;179;9,82;13;3307698;31;Cumple;-19;90,4040404040404;False;False;False;False;False;False;False;False;False;False;False;False;False
+63;2025-04-03;CD Centro;Urbana;236;403;3,86;9;3134113;18;Cumple;167;170,76271186440678;False;False;False;False;False;False;False;False;False;False;True;False;True
+64;2025-04-04;CD Centro;Suburbana;371;112;6,51;8;3953838;33;No cumple;-259;30,18867924528302;False;False;False;False;False;False;False;False;False;False;False;False;False
+65;2025-04-05;CD Centro;Rural;421;326;6,91;8;3562330;5;No cumple;-95;77,43467933491686;False;False;False;False;False;False;False;False;False;False;False;False;False
+66;2025-04-06;CD Sur;Rural;253;196;10,3;6;1688539;16;Cumple;-57;77,4703557312253;False;False;False;False;False;False;False;False;False;False;False;False;False
+67;2025-04-07;CD Sur;Urbana;424;391;3,22;20;2071992;6;Cumple;-33;92,21698113207547;False;False;False;False;False;False;False;False;False;False;False;False;False
+68;2025-04-08;CD Sur;Urbana;294;179;1,65;7;1974693;13;No cumple;-115;60,8843537414966;False;False;False;False;False;False;False;False;False;False;False;False;False
+69;2025-04-09;CD Centro;Suburbana;167;355;6,82;20;3716553;30;No cumple;188;212,5748502994012;False;False;False;False;False;False;False;False;False;False;True;False;True
+70;2025-04-10;CD Sur;Urbana;323;372;5,23;8;4394624;15;No cumple;49;115,17027863777089;False;False;False;False;False;False;False;False;False;False;True;False;True
+71;2025-04-11;CD Norte;Urbana;91;383;4,57;16;2088868;29;Cumple;292;420,8791208791209;False;False;False;False;False;False;False;False;False;False;True;False;True
+72;2025-04-12;CD Norte;Rural;402;175;9,61;0;3239924;37;Cumple;-227;43,53233830845771;False;False;False;False;False;False;False;False;False;False;False;False;False
+73;2025-04-13;CD Centro;Suburbana;173;387;8,68;3;3677183;10;Cumple;214;223,69942196531792;False;False;False;False;False;False;False;False;False;False;True;False;True
+74;2025-04-14;CD Centro;Rural;439;172;2,38;21;3213584;15;Cumple;-267;39,17995444191344;False;False;False;False;False;False;False;False;False;False;False;False;False
+75;2025-04-15;CD Centro;Urbana;441;332;7,26;5;2837582;9;No cumple;-109;75,28344671201815;False;False;False;False;False;False;False;False;False;False;False;False;False
+76;2025-04-16;CD Norte;Suburbana;390;130;9,88;23;4199869;5;No cumple;-260;33,333333333333336;False;False;False;False;False;False;False;False;False;False;False;False;False
+77;2025-04-17;CD Sur;Rural;250;323;11,05;1;2949905;23;No cumple;73;129,2;False;False;False;False;False;False;False;False;False;False;True;False;True
+78;2025-04-18;CD Sur;Urbana;330;393;1,5;8;2399570;29;Cumple;63;119,0909090909091;False;False;False;False;False;False;False;False;False;False;True;False;True
+79;2025-04-19;CD Norte;Urbana;246;76;9,98;13;3336980;5;No cumple;-170;30,89430894308943;False;False;False;False;False;False;False;False;False;False;False;False;False
+80;2025-04-20;CD Norte;Urbana;170;312;1,95;15;2503127;5;No cumple;142;183,52941176470588;False;False;False;False;False;False;False;False;False;False;True;False;True
+81;2025-04-21;CD Centro;Urbana;225;62;8,66;24;1747579;30;Cumple;-163;27,555555555555557;False;False;False;False;False;False;False;False;False;False;False;False;False
+82;2025-04-22;CD Norte;Suburbana;224;419;7,78;14;2206199;14;Cumple;195;187,05357142857142;False;False;False;False;False;False;False;False;False;False;True;False;True
+83;2025-04-23;CD Norte;Rural;151;192;11,5;16;1814250;31;Cumple;41;127,1523178807947;False;False;False;False;False;False;False;False;False;False;True;False;True
+84;2025-04-24;CD Norte;Urbana;198;89;8,13;7;4155096;39;Cumple;-109;44,94949494949495;False;False;False;False;False;False;False;False;False;False;False;False;False
+85;2025-04-25;CD Norte;Suburbana;136;289;2,23;11;1783985;14;Cumple;153;212,5;False;False;False;False;False;False;False;False;False;False;True;False;True
+86;2025-04-26;CD Sur;Rural;325;393;8,54;16;3792584;24;Cumple;68;120,92307692307692;False;False;False;False;False;False;False;False;False;False;True;False;True
+87;2025-04-27;CD Sur;Suburbana;340;251;4,18;6;1840053;21;Cumple;-89;73,82352941176471;False;False;False;False;False;False;False;False;False;False;False;False;False
+88;2025-04-28;CD Sur;Rural;334;340;10,24;1;3907688;26;Cumple;6;101,79640718562874;False;False;False;False;False;False;False;False;False;False;True;False;True
+89;2025-04-29;CD Centro;Rural;254;252;1,83;12;2767210;35;No cumple;-2;99,21259842519684;False;False;False;False;False;False;False;False;False;False;False;False;False
+90;2025-04-30;CD Sur;Suburbana;147;273;4,9;8;4167321;10;No cumple;126;185,71428571428572;False;False;False;False;False;False;False;False;False;False;True;False;True
+91;2025-05-01;CD Centro;Suburbana;320;415;8,6;24;2847102;32;No cumple;95;129,6875;False;False;False;False;False;False;False;False;False;False;True;False;True
+92;2025-05-02;CD Norte;Suburbana;295;167;3,13;11;3589015;10;No cumple;-128;56,610169491525426;False;False;False;False;False;False;False;False;False;False;False;False;False
+93;2025-05-03;CD Norte;Rural;364;299;8,29;1;3553442;18;No cumple;-65;82,14285714285714;False;False;False;False;False;False;False;False;False;False;False;False;False
+94;2025-05-04;CD Centro;Suburbana;252;278;8,82;21;2319190;8;Cumple;26;110,31746031746032;False;False;False;False;False;False;False;False;False;False;True;False;True
+95;2025-05-05;CD Norte;Urbana;372;281;9,2;9;3880928;24;No cumple;-91;75,53763440860214;False;False;False;False;False;False;False;False;False;False;False;False;False
+96;2025-05-06;CD Sur;Rural;111;267;10,69;1;3995793;14;No cumple;156;240,54054054054055;False;False;False;False;False;False;False;False;False;False;True;False;True
+97;2025-05-07;CD Sur;Rural;384;192;5,84;1;3446277;15;No cumple;-192;50,0;False;False;False;False;False;False;False;False;False;False;False;False;False
+98;2025-05-08;CD Centro;Rural;120;209;3,0;12;2981574;30;Cumple;89;174,16666666666666;False;False;False;False;False;False;False;False;False;False;True;False;True
+99;2025-05-09;CD Sur;Urbana;202;298;4,23;6;4442564;12;Cumple;96;147,52475247524754;False;False;False;False;False;False;False;False;False;False;True;False;True
+100;2025-05-10;CD Centro;Rural;267;215;5,59;15;3065397;7;No cumple;-52;80,52434456928839;False;False;False;False;False;False;False;False;False;False;False;False;False
+101;2025-05-11;CD Norte;Rural;335;145;2,07;3;1830913;33;Cumple;-190;43,28358208955224;False;False;False;False;False;False;False;False;False;False;False;False;False
+102;2025-05-12;CD Centro;Suburbana;400;341;8,94;10;2192823;17;Cumple;-59;85,25;False;False;False;False;False;False;False;False;False;False;False;False;False
+103;2025-05-13;CD Sur;Rural;108;425;2,16;22;2368610;21;Cumple;317;393,51851851851853;False;False;False;False;False;False;False;False;False;False;True;False;True
+104;2025-05-14;CD Centro;Urbana;87;65;2,11;13;3376250;35;No cumple;-22;74,71264367816092;False;False;False;False;False;False;False;False;False;False;False;False;False
+105;2025-05-15;CD Norte;Rural;123;233;11,29;19;3230557;31;Cumple;110;189,4308943089431;False;False;False;False;False;False;False;False;False;False;True;False;True
+106;2025-05-16;CD Norte;Urbana;426;333;9,97;22;2786405;13;No cumple;-93;78,16901408450704;False;False;False;False;False;False;False;False;False;False;False;False;False
+107;2025-05-17;CD Centro;Suburbana;213;390;4,16;17;1815318;23;No cumple;177;183,09859154929578;False;False;False;False;False;False;False;False;False;False;True;False;True
+108;2025-05-18;CD Centro;Urbana;412;355;5,09;16;1715179;39;No cumple;-57;86,16504854368932;False;False;False;False;False;False;False;False;False;False;False;False;False
+109;2025-05-19;CD Centro;Rural;401;211;10,17;6;2372509;21;No cumple;-190;52,61845386533666;False;False;False;False;False;False;False;False;False;False;False;False;False
+110;2025-05-20;CD Sur;Urbana;293;254;8,0;22;3976582;28;Cumple;-39;86,68941979522184;False;False;False;False;False;False;False;False;False;False;False;False;False
+111;2025-05-21;CD Norte;Suburbana;169;392;4,28;0;2228161;28;Cumple;223;231,9526627218935;False;False;False;False;False;False;False;False;False;False;True;False;True
+112;2025-05-22;CD Norte;Urbana;260;112;6,21;6;4361742;8;No cumple;-148;43,07692307692308;False;False;False;False;False;False;False;False;False;False;False;False;False
+113;2025-05-23;CD Sur;Suburbana;169;340;10,48;16;1505507;26;Cumple;171;201,18343195266272;False;False;False;False;False;False;False;False;False;False;True;False;True
+114;2025-05-24;CD Sur;Suburbana;101;62;1,51;24;2344472;33;Cumple;-39;61,386138613861384;False;False;False;False;False;False;False;False;False;False;False;False;False
+115;2025-05-25;CD Sur;Urbana;182;259;11,92;13;3384733;22;Cumple;77;142,30769230769232;False;False;False;False;False;False;False;False;False;False;True;False;True
+116;2025-05-26;CD Norte;Rural;187;161;7,44;14;3020279;25;Cumple;-26;86,09625668449198;False;False;False;False;False;False;False;False;False;False;False;False;False
+117;2025-05-27;CD Sur;Rural;245;131;3,41;1;2014767;10;No cumple;-114;53,46938775510204;False;False;False;False;False;False;False;False;False;False;False;False;False
+118;2025-05-28;CD Norte;Rural;361;311;9,9;17;3174416;24;Cumple;-50;86,14958448753463;False;False;False;False;False;False;False;False;False;False;False;False;False
+119;2025-05-29;CD Sur;Rural;148;248;2,3;2;2818564;37;No cumple;100;167,56756756756758;False;False;False;False;False;False;False;False;False;False;True;False;True
+120;2025-05-30;CD Sur;Suburbana;230;293;5,81;1;3674599;39;Cumple;63;127,3913043478261;False;False;False;False;False;False;False;False;False;False;True;False;True
+121;2025-05-31;CD Sur;Rural;112;351;7,52;19;2933062;33;No cumple;239;313,39285714285717;False;False;False;False;False;False;False;False;False;False;True;False;True
+122;2025-06-01;CD Norte;Suburbana;399;412;4,1;0;1961421;19;Cumple;13;103,25814536340852;False;False;False;False;False;False;False;False;False;False;True;False;True
+123;2025-06-02;CD Centro;Rural;306;174;10,79;19;3837259;15;No cumple;-132;56,86274509803921;False;False;False;False;False;False;False;False;False;False;False;False;False
+124;2025-06-03;CD Centro;Suburbana;90;341;8,82;10;2724582;9;No cumple;251;378,8888888888889;False;False;False;False;False;False;False;False;False;False;True;False;True
+125;2025-06-04;CD Sur;Urbana;413;229;3,2;5;2469468;12;Cumple;-184;55,44794188861985;False;False;False;False;False;False;False;False;False;False;False;False;False
+126;2025-06-05;CD Sur;Urbana;243;272;3,1;20;4164331;5;Cumple;29;111,93415637860082;False;False;False;False;False;False;False;False;False;False;True;False;True
+127;2025-06-06;CD Centro;Suburbana;118;367;2,15;19;3298270;30;Cumple;249;311,0169491525424;False;False;False;False;False;False;False;False;False;False;True;False;True
+128;2025-06-07;CD Centro;Rural;439;321;7,5;8;3544485;7;No cumple;-118;73,12072892938497;False;False;False;False;False;False;False;False;False;False;False;False;False
+129;2025-06-08;CD Centro;Urbana;192;315;3,47;1;3141072;22;No cumple;123;164,0625;False;False;False;False;False;False;False;False;False;False;True;False;True
+130;2025-06-09;CD Sur;Urbana;80;139;7,2;13;3453496;33;No cumple;59;173,75;False;False;False;False;False;False;False;False;False;False;True;False;True
+131;2025-06-10;CD Norte;Urbana;162;356;10,1;15;3996330;33;Cumple;194;219,7530864197531;False;False;False;False;False;False;False;False;False;False;True;False;True
+132;2025-06-11;CD Centro;Suburbana;342;320;10,73;15;3979389;22;Cumple;-22;93,5672514619883;False;False;False;False;False;False;False;False;False;False;False;False;False
+133;2025-06-12;CD Norte;Suburbana;338;68;2,72;21;4053139;31;No cumple;-270;20,118343195266274;False;False;False;False;False;False;False;False;False;False;False;False;False
+134;2025-06-13;CD Norte;Rural;94;125;4,99;17;2705490;30;Cumple;31;132,9787234042553;False;False;False;False;False;False;False;False;False;False;True;False;True
+135;2025-06-14;CD Sur;Urbana;254;80;5,88;9;4286673;31;Cumple;-174;31,496062992125985;False;False;False;False;False;False;False;False;False;False;False;False;False
+136;2025-06-15;CD Centro;Urbana;402;318;5,53;1;1873684;23;No cumple;-84;79,1044776119403;False;False;False;False;False;False;False;False;False;False;False;False;False
+137;2025-06-16;CD Centro;Suburbana;367;234;5,9;2;2151384;7;Cumple;-133;63,76021798365122;False;False;False;False;False;False;False;False;False;False;False;False;False
+138;2025-06-17;CD Centro;Suburbana;157;137;6,33;6;2509098;5;Cumple;-20;87,26114649681529;False;False;False;False;False;False;False;False;False;False;False;False;False
+139;2025-06-18;CD Norte;Suburbana;249;324;9,44;0;2913904;21;No cumple;75;130,12048192771084;False;False;False;False;False;False;False;False;False;False;True;False;True
+140;2025-06-19;CD Norte;Suburbana;234;199;4,71;0;3664432;5;Cumple;-35;85,04273504273505;False;False;False;False;False;False;False;False;False;False;False;False;False
+141;2025-06-20;CD Centro;Rural;183;124;5,11;8;2755394;29;No cumple;-59;67,75956284153006;False;False;False;False;False;False;False;False;False;False;False;False;False
+142;2025-06-21;CD Sur;Rural;354;70;5,6;6;3778988;23;No cumple;-284;19,774011299435028;False;False;False;False;False;False;False;False;False;False;False;False;False
+143;2025-06-22;CD Norte;Suburbana;420;421;3,09;16;3722531;21;No cumple;1;100,23809523809524;False;False;False;False;False;False;False;False;False;False;True;False;True
+144;2025-06-23;CD Centro;Rural;103;180;8,12;0;1600607;5;Cumple;77;174,75728155339806;False;False;False;False;False;False;False;False;False;False;True;False;True
+145;2025-06-24;CD Centro;Rural;263;429;5,7;17;2510140;11;Cumple;166;163,11787072243345;False;False;False;False;False;False;False;False;False;False;True;False;True
+146;2025-06-25;CD Centro;Suburbana;428;343;11,12;21;3437061;35;No cumple;-85;80,14018691588785;False;False;False;False;False;False;False;False;False;False;False;False;False
+147;2025-06-26;CD Sur;Suburbana;287;91;10,12;1;3733817;24;Cumple;-196;31,70731707317073;False;False;False;False;False;False;False;False;False;False;False;False;False
+148;2025-06-27;CD Norte;Urbana;381;91;3,92;7;1984835;12;No cumple;-290;23,88451443569554;False;False;False;False;False;False;False;False;False;False;False;False;False
+149;2025-06-28;CD Norte;Urbana;433;349;4,04;4;2620136;33;Cumple;-84;80,60046189376443;False;False;False;False;False;False;False;False;False;False;False;False;False
+150;2025-06-29;CD Centro;Rural;337;325;9,71;5;2812961;32;No cumple;-12;96,43916913946587;False;False;False;False;False;False;False;False;False;False;False;False;False
+151;2025-06-30;CD Norte;Rural;360;281;7,38;15;3731710;20;Cumple;-79;78,05555555555556;False;False;False;False;False;False;False;False;False;False;False;False;False
+152;2025-07-01;CD Norte;Suburbana;183;394;1,61;5;3025468;16;Cumple;211;215,30054644808743;False;False;False;False;False;False;False;False;False;False;True;False;True
+153;2025-07-02;CD Centro;Rural;394;126;8,11;17;3820636;36;No cumple;-268;31,97969543147208;False;False;False;False;False;False;False;False;False;False;False;False;False
+154;2025-07-03;CD Norte;Urbana;372;389;5,65;20;2760804;30;Cumple;17;104,56989247311827;False;False;False;False;False;False;False;False;False;False;True;False;True
+155;2025-07-04;CD Centro;Urbana;122;263;9,74;1;2240195;27;Cumple;141;215,5737704918033;False;False;False;False;False;False;False;False;False;False;True;False;True
+156;2025-07-05;CD Sur;Suburbana;127;181;9,34;5;2898712;22;No cumple;54;142,51968503937007;False;False;False;False;False;False;False;False;False;False;True;False;True
+157;2025-07-06;CD Centro;Urbana;422;381;11,18;24;2844688;8;No cumple;-41;90,28436018957346;False;False;False;False;False;False;False;False;False;False;False;False;False
+158;2025-07-07;CD Sur;Urbana;164;251;8,84;0;2330820;30;No cumple;87;153,0487804878049;False;False;False;False;False;False;False;False;False;False;True;False;True
+159;2025-07-08;CD Sur;Suburbana;280;141;11,09;7;3218247;11;Cumple;-139;50,357142857142854;False;False;False;False;False;False;False;False;False;False;False;False;False
+160;2025-07-09;CD Norte;Rural;423;193;4,49;16;3580986;11;No cumple;-230;45,62647754137116;False;False;False;False;False;False;False;False;False;False;False;False;False
+161;2025-07-10;CD Norte;Urbana;254;171;5,06;16;3155945;11;No cumple;-83;67,32283464566929;False;False;False;False;False;False;False;False;False;False;False;False;False
+162;2025-07-11;CD Centro;Urbana;387;226;2,12;24;4259706;17;No cumple;-161;58,39793281653747;False;False;False;False;False;False;False;False;False;False;False;False;False
+163;2025-07-12;CD Centro;Rural;107;411;10,6;12;2956882;34;No cumple;304;384,1121495327103;False;False;False;False;False;False;False;False;False;False;True;False;True
+164;2025-07-13;CD Norte;Suburbana;371;110;3,12;22;3723466;27;Cumple;-261;29,649595687331537;False;False;False;False;False;False;False;False;False;False;False;False;False
+165;2025-07-14;CD Centro;Suburbana;286;202;7,29;3;4211476;26;Cumple;-84;70,62937062937063;False;False;False;False;False;False;False;False;False;False;False;False;False
+166;2025-07-15;CD Centro;Suburbana;230;180;6,85;20;3769587;15;Cumple;-50;78,26086956521739;False;False;False;False;False;False;False;False;False;False;False;False;False
+167;2025-07-16;CD Centro;Suburbana;196;269;10,05;4;3257157;15;No cumple;73;137,24489795918367;False;False;False;False;False;False;False;False;False;False;True;False;True
+168;2025-07-17;CD Norte;Rural;169;428;5,57;6;3771580;8;No cumple;259;253,25443786982248;False;False;False;False;False;False;False;False;False;False;True;False;True
+169;2025-07-18;CD Norte;Urbana;197;321;3,0;5;1562377;22;Cumple;124;162,94416243654823;False;False;False;False;False;False;False;False;False;False;True;False;True
+170;2025-07-19;CD Sur;Suburbana;269;429;5,52;14;3606319;26;Cumple;160;159,47955390334573;False;False;False;False;False;False;False;False;False;False;True;False;True
+171;2025-07-20;CD Centro;Rural;361;184;2,0;20;3808956;36;Cumple;-177;50,96952908587257;False;False;False;False;False;False;False;False;False;False;False;False;False
+172;2025-07-21;CD Centro;Urbana;110;400;4,67;6;1857998;30;No cumple;290;363,6363636363636;False;False;False;False;False;False;False;False;False;False;True;False;True
+173;2025-07-22;CD Sur;Rural;186;184;8,12;7;2838904;18;No cumple;-2;98,9247311827957;False;False;False;False;False;False;False;False;False;False;False;False;False
+174;2025-07-23;CD Norte;Urbana;156;82;2,1;6;3740797;14;Cumple;-74;52,56410256410256;False;False;False;False;False;False;False;False;False;False;False;False;False
+175;2025-07-24;CD Sur;Rural;423;298;11,89;15;2789977;21;Cumple;-125;70,44917257683215;False;False;False;False;False;False;False;False;False;False;False;False;False
+176;2025-07-25;CD Norte;Rural;438;285;7,13;5;3439898;14;No cumple;-153;65,06849315068493;False;False;False;False;False;False;False;False;False;False;False;False;False
+177;2025-07-26;CD Sur;Urbana;329;419;4,65;20;1797491;24;No cumple;90;127,35562310030394;False;False;False;False;False;False;False;False;False;False;True;False;True
+178;2025-07-27;CD Sur;Suburbana;328;111;10,25;1;1512137;18;No cumple;-217;33,84146341463415;False;False;False;False;False;False;False;False;False;False;False;False;False
+179;2025-07-28;CD Centro;Urbana;168;412;2,94;14;3263118;38;No cumple;244;245,23809523809524;False;False;False;False;False;False;False;False;False;False;True;False;True
+180;2025-07-29;CD Centro;Rural;422;237;4,88;11;3052881;35;Cumple;-185;56,161137440758296;False;False;False;False;False;False;False;False;False;False;False;False;False
+181;2025-07-30;CD Centro;Urbana;235;370;11,34;24;1664803;22;Cumple;135;157,4468085106383;False;False;False;False;False;False;False;False;False;False;True;False;True
+182;2025-07-31;CD Centro;Rural;386;76;4,02;16;3321784;15;No cumple;-310;19,689119170984455;False;False;False;False;False;False;False;False;False;False;False;False;False
+183;2025-08-01;CD Centro;Rural;443;175;9,2;15;4424003;26;No cumple;-268;39,503386004514674;False;False;False;False;False;False;False;False;False;False;False;False;False
+184;2025-08-02;CD Sur;Suburbana;97;359;2,35;13;1964640;5;No cumple;262;370,10309278350513;False;False;False;False;False;False;False;False;False;False;True;False;True
+185;2025-08-03;CD Norte;Rural;132;207;7,09;11;2743832;13;Cumple;75;156,8181818181818;False;False;False;False;False;False;False;False;False;False;True;False;True
+186;2025-08-04;CD Norte;Rural;84;334;8,41;15;3143800;38;Cumple;250;397,6190476190476;False;False;False;False;False;False;False;False;False;False;True;False;True
+187;2025-08-05;CD Centro;Urbana;169;270;3,7;15;2580674;31;Cumple;101;159,76331360946745;False;False;False;False;False;False;False;False;False;False;True;False;True
+188;2025-08-06;CD Centro;Suburbana;301;60;4,94;21;4102110;39;Cumple;-241;19,93355481727575;False;False;False;False;False;False;False;False;False;False;False;False;False
+189;2025-08-07;CD Sur;Urbana;411;72;7,28;1;1952311;23;No cumple;-339;17,51824817518248;False;False;False;False;False;False;False;False;False;False;False;False;False
+190;2025-08-08;CD Centro;Suburbana;181;105;7,69;7;4173940;23;No cumple;-76;58,011049723756905;False;False;False;False;False;False;False;False;False;False;False;False;False
+191;2025-08-09;CD Centro;Urbana;334;337;3,12;1;2667683;24;No cumple;3;100,89820359281437;False;False;False;False;False;False;False;False;False;False;True;False;True
+192;2025-08-10;CD Sur;Suburbana;303;332;5,81;15;4395887;29;Cumple;29;109,57095709570957;False;False;False;False;False;False;False;False;False;False;True;False;True
+193;2025-08-11;CD Norte;Rural;138;234;12,0;14;2190411;36;No cumple;96;169,56521739130434;False;False;False;False;False;False;False;False;False;False;True;False;True
+194;2025-08-12;CD Centro;Suburbana;83;331;4,89;20;3251489;5;No cumple;248;398,7951807228916;False;False;False;False;False;False;False;False;False;False;True;False;True
+195;2025-08-13;CD Sur;Suburbana;328;422;9,75;14;2029213;20;No cumple;94;128,65853658536585;False;False;False;False;False;False;False;False;False;False;True;False;True
+196;2025-08-14;CD Sur;Suburbana;311;310;3,62;3;3518945;39;No cumple;-1;99,67845659163987;False;False;False;False;False;False;False;False;False;False;False;False;False
+197;2025-08-15;CD Sur;Urbana;142;262;6,34;16;2070581;10;No cumple;120;184,50704225352112;False;False;False;False;False;False;False;False;False;False;True;False;True
+198;2025-08-16;CD Norte;Urbana;80;149;6,94;22;3775982;34;Cumple;69;186,25;False;False;False;False;False;False;False;False;False;False;True;False;True
+199;2025-08-17;CD Sur;Urbana;444;380;7,76;8;2481084;15;Cumple;-64;85,58558558558559;False;False;False;False;False;False;False;False;False;False;False;False;False
+200;2025-08-18;CD Norte;Rural;200;148;9,04;12;4100467;34;Cumple;-52;74,0;False;False;False;False;False;False;False;False;False;False;False;False;False
+201;2025-08-19;CD Norte;Urbana;159;92;9,86;16;3269091;35;Cumple;-67;57,861635220125784;False;False;False;False;False;False;False;False;False;False;False;False;False

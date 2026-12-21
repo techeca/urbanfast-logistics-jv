@@ -204,13 +204,17 @@ Las funciones se comparten entre el script y el notebook. Joblib permite procesa
 
 ## 7. Calidad, límites y uso responsable
 
+La [auditoría de calidad](docs/evaluacion_calidad.md) documenta las reglas aplicadas antes de preparar datos, con 100 % de completitud, 0 duplicados y 85 alertas de volumen (42,5 %). La razón bruta de 96,34 % contrasta con 63,13 % del subconjunto comparable (115 filas); ninguna equivale a una tasa global validada. Se generan los CSV de [resumen](outputs/calidad_resumen.csv), [perfil por variable](outputs/calidad_variables.csv), [registros](outputs/calidad_registros.csv) y [grupos](outputs/calidad_grupos.csv). El módulo src/calidad.py se integra al script y notebook. Los errores basales bloquean el análisis tras exportar el diagnóstico. Las alertas se conservan sin corrección automática.
+
+![Dashboard de calidad de los datos](dashboards/dashboard_calidad.png)
+
 La validación inicial no encontró valores nulos en las variables originales ni filas exactamente duplicadas. Se identificaron 85 registros donde los envíos entregados superan los programados. Bajo el supuesto de que ambos campos miden el mismo universo, se trata de una inconsistencia que requiere revisión con el área responsable. Los registros se mantienen, se marcan mediante `volumen_consistente` y se excluyen únicamente del cálculo de la tasa de entrega. No se imputaron ni modificaron valores originales.
 
 El dataset no especifica la moneda, no identifica envíos individuales ni permite confirmar el plazo contractual de cada paquete. Agosto cubre solamente hasta el día 19. Las comparaciones son descriptivas y no establecen causalidad. No deben emplearse para atribuir responsabilidades individuales ni justificar reasignaciones sin validación operacional complementaria.
 
 ## 8. Reproducibilidad y actualización
 
-En la etapa inicial, los dos CSV y el PNG presentaron huellas SHA-256 iguales entre dos ejecuciones con Python 3.12.16. La comprobación modular amplía la comparación a los dos CSV estadísticos y al artefacto Joblib. El archivo original conservó su huella. Una prueba funcional con una fila sintética generó 201 registros en ambos CSV y un nuevo dashboard, sin modificar la fuente oficial. La fila de prueba no representa un evento real y no forma parte de los resultados oficiales.
+En la etapa inicial, los dos CSV y el PNG presentaron huellas SHA-256 iguales entre dos ejecuciones con Python 3.12.16. La comprobación modular incorpora los dos CSV estadísticos, el artefacto Joblib, los cuatro CSV de calidad y el dashboard de calidad (11 productos en total). El archivo original conservó su huella. Una prueba funcional con una fila sintética generó 201 registros en ambos CSV y un nuevo dashboard, sin modificar la fuente oficial. La fila de prueba no representa un evento real y no forma parte de los resultados oficiales.
 
 Para incorporar una nueva fuente real, conservar la versión original, verificar el esquema y ejecutar, únicamente cuando exista el nuevo archivo:
 

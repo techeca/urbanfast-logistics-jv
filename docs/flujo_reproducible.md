@@ -47,7 +47,7 @@ Registrar en Git el archivo de versiones resueltas (`requirements-lock.txt`). Pa
 .\.venv\Scripts\python.exe verificar_reproducibilidad.py
 ```
 
-La prueba ejecuta el pipeline dos veces en carpetas temporales independientes, compara las huellas SHA-256 de los dos CSV por área, el dashboard, los dos CSV estadísticos y el artefacto Joblib, y comprueba que la fuente y los archivos Python de la canalización no se hayan alterado. Después realiza una prueba sintética con una fila adicional; no representa una nueva operación real y no altera ni se incorpora a los resultados oficiales. Las carpetas temporales desaparecen al terminar la prueba. La igualdad binaria del PNG se exige dentro del mismo entorno; entre sistemas operativos, fuentes y configuraciones gráficas pueden cambiar su hash aunque los datos sean iguales.
+La prueba ejecuta el pipeline dos veces en carpetas temporales independientes, compara las huellas SHA-256 de los dos CSV por área, el dashboard, los dos CSV estadísticos y el artefacto Joblib, los cuatro CSV de auditoría y el dashboard de calidad (11 archivos), y comprueba que la fuente y los archivos Python de la canalización no se hayan alterado. Después realiza una prueba sintética con una fila adicional; no representa una nueva operación real y no altera ni se incorpora a los resultados oficiales. Las carpetas temporales desaparecen al terminar la prueba. La igualdad binaria del PNG se exige dentro del mismo entorno; entre sistemas operativos, fuentes y configuraciones gráficas pueden cambiar su hash aunque los datos sean iguales.
 
 ## Actualizar con datos reales
 
@@ -59,7 +59,7 @@ La prueba ejecuta el pipeline dos veces en carpetas temporales independientes, c
 .\.venv\Scripts\python.exe main.py --dataset data/raw/logistica_actualizada.xlsx --output-dir runs/actualizacion_01
 ```
 
-4. Revisar los indicadores, alertas e inconsistencias y comparar resultados con la versión oficial.
+4. Revisar los CSV de auditoría generados antes de preparar los datos. Si los controles basales bloquean el análisis, conciliar la fuente antes de reintentar en un directorio de resultados independiente. Comparar los resultados con la versión oficial si pasa los controles.
 5. Registrar la fuente y los cambios autorizados en Git, identificando el commit correspondiente. Compartir los datos únicamente con quienes tengan autorización. Los artefactos alternativos están en `runs/` y pueden incorporarse de manera selectiva cuando corresponda.
 
 ## Gestión de versiones

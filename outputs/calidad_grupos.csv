@@ -1,0 +1,9 @@
+﻿dimension;grupo;registros;con_exceso;porcentaje_exceso
+centro_distribucion;CD Centro;70;26;37,142857142857146
+centro_distribucion;CD Norte;72;29;40,27777777777778
+centro_distribucion;CD Sur;58;30;51,724137931034484
+zona_reparto;Rural;65;25;38,46153846153846
+zona_reparto;Suburbana;64;32;50,0
+zona_reparto;Urbana;71;28;39,436619718309856
+cumplimiento_plazo;Cumple;100;44;44,0
+cumplimiento_plazo;No cumple;100;41;41,0

@@ -19,6 +19,11 @@ ARCHIVOS = (
     "outputs/estadisticas_centros.csv",
     "outputs/correlaciones.csv",
     "outputs/resultados_analiticos.joblib",
+    "outputs/calidad_resumen.csv",
+    "outputs/calidad_variables.csv",
+    "outputs/calidad_registros.csv",
+    "outputs/calidad_grupos.csv",
+    "dashboards/dashboard_calidad.png",
 )
 
 
