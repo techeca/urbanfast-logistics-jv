@@ -67,6 +67,12 @@ cumplimiento_plazo, envios_entregados, volumen_consistente
 
 Ambos archivos utilizan punto y coma como delimitador, coma decimal y codificación UTF-8 con BOM. En Python se leen mediante `pd.read_csv(ruta, sep=";", decimal=",")`. Los campos de tasa faltantes se dejan vacíos en el CSV; no equivalen a cero.
 
+### Resultados analíticos adicionales
+
+- [estadisticas_centros.csv](../outputs/estadisticas_centros.csv): centro, número de observaciones válidas, media, desviación estándar muestral (ddof=1), percentil 25, mediana y percentil 75 del tiempo de entrega en horas.
+- [correlaciones.csv](../outputs/correlaciones.csv): variables comparadas, pares finitos, coeficiente rho de Spearman y valor p exploratorio. `cumple` se interpreta como 1 (Cumple) o 0 (No cumple). Las correlaciones no se calculan si hay menos de tres pares o una variable es constante.
+- [resultados_analiticos.joblib](../outputs/resultados_analiticos.joblib): diccionario persistido con indicadores, tablas estadísticas y huella SHA-256 del dataset utilizado.
+
 ## Consideraciones de calidad
 
 - La validación inicial identificó 85 registros con más envíos entregados que programados.
