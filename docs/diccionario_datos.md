@@ -73,6 +73,15 @@ Ambos archivos utilizan punto y coma como delimitador, coma decimal y codificaci
 - [correlaciones.csv](../outputs/correlaciones.csv): variables comparadas, pares finitos, coeficiente rho de Spearman y valor p exploratorio. `cumple` se interpreta como 1 (Cumple) o 0 (No cumple). Las correlaciones no se calculan si hay menos de tres pares o una variable es constante.
 - [resultados_analiticos.joblib](../outputs/resultados_analiticos.joblib): diccionario persistido con indicadores, tablas estadísticas y huella SHA-256 del dataset utilizado.
 
+## Salidas de evaluación de calidad
+
+- `calidad_resumen.csv`: indicadores de controles sobre el archivo original.
+- `calidad_variables.csv`: perfil por variable, tipos, faltantes y extremos IQR para magnitudes numéricas.
+- `calidad_registros.csv`: variables originales, fila de Excel, diferencia entre entregados y programados, razón bruta por fila (no KPI validado), banderas booleanas de las reglas y alerta consolidada.
+- `calidad_grupos.csv`: dimensión, grupo, registros, número y porcentaje de registros con exceso de entregados.
+
+Consultar [evaluación de calidad](evaluacion_calidad.md).
+
 ## Consideraciones de calidad
 
 - La validación inicial identificó 85 registros con más envíos entregados que programados.

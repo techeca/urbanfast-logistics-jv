@@ -1,0 +1,23 @@
+﻿indicador;valor
+Registros;200,0
+Columnas originales;10,0
+Columnas requeridas ausentes;0,0
+Celdas faltantes en esquema requerido;0,0
+Completitud (%);100,0
+Filas exactamente duplicadas (adicionales);0,0
+Filas de clave operacional repetida;0,0
+Fechas invalidas;0,0
+Celdas numericas invalidas;0,0
+Categorias invalidas;0,0
+Celdas con valores negativos;0,0
+Conteos no enteros;0,0
+Registros con programados igual a cero;0,0
+Registros con vehiculos igual a cero;0,0
+Registros atipicos por IQR;0,0
+Dias sin registros en periodo observado;0,0
+Registros entregados > programados;85,0
+Registros de volumen comparable;115,0
+Registros con exceso (%);42,5
+Registros con alguna alerta;85,0
+Razon bruta entregados/programados (%);96,34294155524412
+Razon subconjunto comparable (%);63,13387697791219

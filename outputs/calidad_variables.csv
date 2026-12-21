@@ -1,0 +1,11 @@
+﻿variable;tipo_original;faltantes;valores_distintos;minimo;maximo;q1;q3;limite_inferior_iqr;limite_superior_iqr;atipicos_iqr
+fecha_registro;datetime64[ns];0;200;;;;;;;
+centro_distribucion;object;0;3;;;;;;;
+zona_reparto;object;0;3;;;;;;;
+envios_programados;int64;0;157;80,0;448,0;167,75;371,0;-137,125;675,875;0,0
+envios_entregados;int64;0;157;60,0;429,0;159,0;346,75;-122,625;628,375;0,0
+tiempo_promedio_entrega_hr;float64;0;186;1,5;12,0;3,6975000000000002;9,17;-4,51125;17,37875;0,0
+incidencias;int64;0;25;0,0;24,0;6,0;17,0;-10,5;33,5;0,0
+costo_operativo_diario;int64;0;200;1505507,0;4442564,0;2341059,0;3732236,75;254292,375;5819003,375;0,0
+vehiculos_en_ruta;int64;0;35;5,0;39,0;14,0;31,0;-11,5;56,5;0,0
+cumplimiento_plazo;object;0;2;;;;;;;

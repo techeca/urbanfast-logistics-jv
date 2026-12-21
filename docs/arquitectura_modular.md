@@ -5,12 +5,14 @@ El script principal coordina funciones con una responsabilidad definida. El note
 | Módulo | Responsabilidad |
 |---|---|
 | `src/configuracion.py` | Rutas y esquema de datos. |
+| `src/calidad.py` | Auditoría previa de la fuente, exportación de banderas y dashboard de calidad. |
 | `src/datos.py` | Lectura y validación inicial del Excel, generación de variables derivadas. |
 | `src/analitica.py` | KPI, comparaciones, estadística descriptiva con NumPy, Spearman con SciPy y procesamiento independiente de centros con Joblib. |
 | `src/visualizacion.py` | Generación del dashboard original. |
 | `src/salidas.py` | Exportación de CSV y persistencia/carga de resultados Joblib. |
 | `main.py` | Coordinación de los módulos y argumentos de ejecución. |
 | `consultar_resultados.py` | Consulta de los resultados previamente guardados sin leer ni procesar el Excel. |
+| `tests/test_calidad.py` | Verificación de alertas y controles basales con fuente oficial y casos sintéticos temporales. |
 | `tests/test_modulos.py` | Pruebas de cálculo, equivalencia serie/paralelo y recuperación de resultados. |
 
 ## Uso desde macOS

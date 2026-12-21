@@ -4,6 +4,7 @@ from pathlib import Path
 
 from src.configuracion import ROOT, DATASET, COLS
 from src.datos import cargar_datos
+from src.calidad import ejecutar_auditoria
 from src.analitica import (
     resumen, comparacion_centros, comparacion_zonas, comparacion_estado,
     estadisticas_por_centro, analizar_correlaciones,
@@ -16,6 +17,9 @@ def ejecutar_analisis(dataset=DATASET, directorio=ROOT, n_jobs=2):
     """Ejecuta y coordina los módulos sin replicar la lógica de cálculo."""
     directorio = Path(directorio)
     salida = directorio / "outputs"
+    auditoria = ejecutar_auditoria(dataset, directorio)
+    if auditoria["bloquea_analisis"]:
+        raise ValueError("La fuente no supera los controles basales. Revisar outputs/calidad_*.csv.")
     df = cargar_datos(dataset)
     kpi = resumen(df)
     centros = comparacion_centros(df)
